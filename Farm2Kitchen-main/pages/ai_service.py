@@ -2,7 +2,7 @@ import google.generativeai as genai
 from django.conf import settings
 
 # PASTE YOUR KEY HERE
-GOOGLE_API_KEY = "AIzaSyCoIaEm0ZDKS_QJQg1EqsQCHH_EnGbmaGA"
+GOOGLE_API_KEY = "PASTE_YOUR_API_HERE"
 
 genai.configure(api_key=GOOGLE_API_KEY)
 
